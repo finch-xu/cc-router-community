@@ -13,6 +13,8 @@
 
 这里是 [cc-router](https://github.com/finch-xu/cc-router) 插件商店的目录，名叫 **Sparrow Bakery**。app 里的「插件」页读的就是这个仓库生成的 `index.json`。
 
+**👉 [查看已上架的全部插件](PLUGINS.md)**
+
 目前开放的插件类型：
 
 | 类型 | 目录 | 说明 |
@@ -37,7 +39,7 @@ media/<插件 id>/logo.png        ← 可选, ≤ 100 KB
 media/<插件 id>/shot-1.png      ← 可选, 每张 ≤ 500 KB, 最多 4 张
 ```
 
-`index.json` 由 CI 自动生成，请不要手改。
+`index.json` 与插件列表 `PLUGINS*.md` 都由 CI 自动生成，请不要手改。
 
 ## 让 AI 帮你做插件
 

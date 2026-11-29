@@ -2,7 +2,7 @@
 // 校验全部插件条目, 并 (带 --write 时) 生成 index.json。
 //
 //   node scripts/check.mjs            PR 上跑: 只校验, 有错误即退出 1, 结果写进 $GITHUB_STEP_SUMMARY
-//   node scripts/check.mjs --write    合并后跑: 校验 + 写 index.json
+//   node scripts/check.mjs --write    合并后跑: 校验 + 写 index.json 与插件列表 PLUGINS*.md
 //
 // 校验规则不在本仓库: 直接 import cc-router 主仓库的 src/plugins/*.ts (CI 把它检出到 .cc-router/),
 // 与 app 安装时跑的是同一份代码, 两边不会对不上。需要 Node 22.18+ (原生 TS type stripping)。
@@ -79,6 +79,19 @@ function rustCheck(files) {
   }
 }
 const raw = (repo, commit, path) => `https://raw.githubusercontent.com/${repo}/${commit}/${path}`;
+
+/**
+ * 条目文件在本仓库主线上的首次加入 / 最近一次修改时间 (ISO 8601, 提交时间)。
+ * 用 --first-parent: 走 PR 合并时取的是合并进 main 的那一刻, 不是作者在分支上提交的时间。
+ * 需要完整历史 (publish.yml 的 checkout 用 fetch-depth: 0); 不在 git 里或还没提交时返回空。
+ */
+function gitDates(rel) {
+  const r = spawnSync("git", ["log", "--first-parent", "--format=%cI", "--", rel], { cwd: ROOT, encoding: "utf8" });
+  const stamps = r.status === 0 ? r.stdout.split("\n").filter(Boolean) : [];
+  if (stamps.length === 0) return {};
+  const iso = (s) => new Date(s).toISOString();
+  return { addedAt: iso(stamps[stamps.length - 1]), updatedAt: iso(stamps[0]) };
+}
 
 async function fetchBytes(url) {
   const r = await fetch(url, { headers: { "user-agent": "cc-router-community-ci" } });
@@ -251,6 +264,7 @@ async function checkEntry(type, file) {
       logo: media.logo,
       screenshots: media.screenshots,
       latest: { version: man.version, commit, sha256: packageHash(files), minApp: man.minApp },
+      ...gitDates(`plugins/${type}/${file}`),
       revoked: entry.revoked,
     },
   };
@@ -309,6 +323,8 @@ if (WRITE) {
   } else {
     console.log("index.json 无变化");
   }
+  const { writePluginList } = await import("./plugin-list.mjs");
+  for (const f of writePluginList(ROOT, plugins)) console.log(`${f} 已更新`);
 } else if (failed.length) {
   process.exit(1);
 }
