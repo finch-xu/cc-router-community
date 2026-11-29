@@ -1,0 +1,8 @@
+{
+  "repo": "finch-xu/cc-router",
+  "path": "examples/plugins/search-kimi",
+  "tags": ["search:api"],
+  "versions": [
+    { "commit": "7e0351f9f84bdecfb47f64c96eaf0ec4612a9186" }
+  ]
+}
