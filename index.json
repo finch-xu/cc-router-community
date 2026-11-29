@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generatedAt": "2026-11-22T13:34:41.172Z",
+  "generatedAt": "2026-11-29T13:50:27.231Z",
   "plugins": [
     {
       "id": "sparrow-sun",
@@ -363,6 +363,94 @@
         "version": "1.0.0",
         "commit": "44f8c4dd20884a5a695809ad380418cee1f6006d",
         "sha256": "4b45cf32199dd86d65e452eb4049cdf9e413c14a7539e51cb29cbe5fe05830a1"
+      }
+    },
+    {
+      "id": "search-deepseek",
+      "type": "search",
+      "name": {
+        "zh": "DeepSeek 联网搜索",
+        "zh-Hant": "DeepSeek 聯網搜尋",
+        "en": "DeepSeek web search",
+        "ja": "DeepSeek Web 検索"
+      },
+      "description": {
+        "zh": "让不支持联网搜索的模型也能搜索：接管 Claude Code 的联网搜索请求，用你的 DeepSeek 订阅完成。默认调用 DeepSeek 搜索 API（每 1000 次约 0.75 美元，不消耗模型 token），也可以切换成由 DeepSeek 模型在服务端搜索。",
+        "zh-Hant": "讓不支援聯網搜尋的模型也能搜尋：接管 Claude Code 的聯網搜尋請求，用你的 DeepSeek 訂閱完成。預設呼叫 DeepSeek 搜尋 API（每 1000 次約 0.75 美元，不消耗模型 token），也可以切換成由 DeepSeek 模型在伺服器端搜尋。",
+        "en": "Lets models without web search search the web: takes over Claude Code's web search requests and serves them with your DeepSeek subscription. Uses the DeepSeek Search API by default (about $0.75 per 1,000 searches, no model tokens), or switch to letting a DeepSeek model search server-side.",
+        "ja": "Web 検索に対応していないモデルでも検索できるようにします。Claude Code の Web 検索リクエストを引き受け、DeepSeek サブスクリプションで処理します。既定では DeepSeek 検索 API（1,000 回あたり約 0.75 ドル、モデルのトークンは消費しません）を使い、DeepSeek モデルによるサーバー側検索にも切り替えられます。"
+      },
+      "author": "cc-router",
+      "license": "MIT",
+      "repo": "finch-xu/cc-router",
+      "path": "examples/plugins/search-deepseek",
+      "tags": [
+        "search:api",
+        "search:model"
+      ],
+      "screenshots": [],
+      "latest": {
+        "version": "1.0.0",
+        "commit": "7e0351f9f84bdecfb47f64c96eaf0ec4612a9186",
+        "sha256": "e22e2a3430db60d7b004ea16c0965bd10581330cf385292918b8940277496cf9"
+      }
+    },
+    {
+      "id": "search-kimi",
+      "type": "search",
+      "name": {
+        "zh": "Kimi 联网搜索",
+        "zh-Hant": "Kimi 聯網搜尋",
+        "en": "Kimi web search",
+        "ja": "Kimi Web 検索"
+      },
+      "description": {
+        "zh": "让不支持联网搜索的模型也能搜索：接管 Claude Code 的联网搜索请求，用你的 Kimi（月之暗面开放平台）订阅调用 Kimi 搜索 API 完成，不消耗模型 token。Kimi Coding 套餐的订阅不能用于搜索 API。",
+        "zh-Hant": "讓不支援聯網搜尋的模型也能搜尋：接管 Claude Code 的聯網搜尋請求，用你的 Kimi（月之暗面開放平台）訂閱呼叫 Kimi 搜尋 API 完成，不消耗模型 token。Kimi Coding 方案的訂閱不能用於搜尋 API。",
+        "en": "Lets models without web search search the web: takes over Claude Code's web search requests and serves them through the Kimi Search API with your Kimi (Moonshot platform) subscription, without model tokens. Kimi Coding plan subscriptions cannot call the Search API.",
+        "ja": "Web 検索に対応していないモデルでも検索できるようにします。Claude Code の Web 検索リクエストを引き受け、Kimi（Moonshot プラットフォーム）サブスクリプションで Kimi 検索 API を呼び出して処理します。モデルのトークンは消費しません。Kimi Coding プランのサブスクリプションは検索 API に使えません。"
+      },
+      "author": "cc-router",
+      "license": "MIT",
+      "repo": "finch-xu/cc-router",
+      "path": "examples/plugins/search-kimi",
+      "tags": [
+        "search:api"
+      ],
+      "screenshots": [],
+      "latest": {
+        "version": "1.0.0",
+        "commit": "7e0351f9f84bdecfb47f64c96eaf0ec4612a9186",
+        "sha256": "98c3022a8e2dd84107ca8615dc537ee150fb573af634a9937000a1f894abda8b"
+      }
+    },
+    {
+      "id": "search-model",
+      "type": "search",
+      "name": {
+        "zh": "自选模型联网搜索",
+        "zh-Hant": "自選模型聯網搜尋",
+        "en": "Web search with a model you choose",
+        "ja": "選んだモデルで Web 検索"
+      },
+      "description": {
+        "zh": "接管 Claude Code 的联网搜索请求，统一交给你选的一个订阅和模型，由它在服务端搜索。适合主力模型不支持联网搜索、但另有支持的订阅（如 Anthropic 官方、DeepSeek）的情况。",
+        "zh-Hant": "接管 Claude Code 的聯網搜尋請求，統一交給你選的一個訂閱和模型，由它在伺服器端搜尋。適合主力模型不支援聯網搜尋、但另有支援的訂閱（如 Anthropic 官方、DeepSeek）的情況。",
+        "en": "Takes over Claude Code's web search requests and sends them all to one subscription and model you choose, which searches server-side. Useful when your main model can't search but another subscription (such as Anthropic or DeepSeek) can.",
+        "ja": "Claude Code の Web 検索リクエストを引き受け、選んだ 1 つのサブスクリプションとモデルにまとめて送り、サーバー側で検索させます。メインのモデルは検索できないが、別に対応したサブスクリプション（Anthropic 公式や DeepSeek など）がある場合に便利です。"
+      },
+      "author": "cc-router",
+      "license": "MIT",
+      "repo": "finch-xu/cc-router",
+      "path": "examples/plugins/search-model",
+      "tags": [
+        "search:model"
+      ],
+      "screenshots": [],
+      "latest": {
+        "version": "1.0.0",
+        "commit": "7e0351f9f84bdecfb47f64c96eaf0ec4612a9186",
+        "sha256": "b416f1cf51a8b7e4e1e93de5a8b584413f2936bf772b3efbab77db451ba4a35e"
       }
     }
   ]
