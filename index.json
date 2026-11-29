@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generatedAt": "2026-11-29T13:50:27.231Z",
+  "generatedAt": "2026-11-29T16:24:32.924Z",
   "plugins": [
     {
       "id": "sparrow-sun",
@@ -33,7 +33,9 @@
         "version": "1.0.0",
         "commit": "aa9c901af88334183a32825048d99bbef12d884e",
         "sha256": "c16f1406c797b8f51156439a9acc785a02b80c07300aae10560a84e976fd5f44"
-      }
+      },
+      "addedAt": "2026-11-22T04:58:23.000Z",
+      "updatedAt": "2026-11-22T04:58:23.000Z"
     },
     {
       "id": "receipt-sparrow-bakery",
@@ -66,7 +68,9 @@
         "version": "1.0.2",
         "commit": "45fae26d8c95ffb1267b4a6703fea71312e78179",
         "sha256": "b4018538aaca34611e3deba5bc9ef30c5fa79fab278537fbd09c6f8ab14177bc"
-      }
+      },
+      "addedAt": "2026-11-22T05:19:13.000Z",
+      "updatedAt": "2026-11-22T05:44:23.000Z"
     },
     {
       "id": "model-pricing",
@@ -97,7 +101,9 @@
         "version": "1.0.0",
         "commit": "ba74a47c980d374ac0be32a217382b0772eb88c6",
         "sha256": "0147c9c133a9e5aaa11d56853053ca3736f82a20edf71e6eea825634679a7230"
-      }
+      },
+      "addedAt": "2026-11-22T13:20:25.000Z",
+      "updatedAt": "2026-11-22T13:20:25.000Z"
     },
     {
       "id": "data-masking",
@@ -127,7 +133,9 @@
         "version": "1.0.0",
         "commit": "e3d5042fd06dcf184be8a083f2facff7ee86f070",
         "sha256": "ac1f77644b25c52eb910c4c6757c2edaf47d47d593de6ad45310879fe53eec3e"
-      }
+      },
+      "addedAt": "2026-11-22T13:34:07.000Z",
+      "updatedAt": "2026-11-22T13:34:07.000Z"
     },
     {
       "id": "rules-side-tasks",
@@ -157,7 +165,9 @@
         "version": "1.0.0",
         "commit": "44f8c4dd20884a5a695809ad380418cee1f6006d",
         "sha256": "3384e0903f7997b21d2b8ed9fd404643b377036fbd9fdb5de7bb1bd9bb793d4e"
-      }
+      },
+      "addedAt": "2026-11-22T12:45:39.000Z",
+      "updatedAt": "2026-11-22T12:45:39.000Z"
     },
     {
       "id": "notifier-bark",
@@ -187,7 +197,9 @@
         "version": "1.0.0",
         "commit": "44f8c4dd20884a5a695809ad380418cee1f6006d",
         "sha256": "efcb5172df941b394f0cd32e0b6ae92d46993b2afd5736abb9b9e6b467d62ee1"
-      }
+      },
+      "addedAt": "2026-11-22T12:45:39.000Z",
+      "updatedAt": "2026-11-22T12:45:39.000Z"
     },
     {
       "id": "notifier-dingtalk",
@@ -216,7 +228,9 @@
         "version": "1.0.0",
         "commit": "44f8c4dd20884a5a695809ad380418cee1f6006d",
         "sha256": "f61590535f9b84b431688c991b874e647d4b7287749d8ab04260e3e7f1db3fd3"
-      }
+      },
+      "addedAt": "2026-11-22T12:45:39.000Z",
+      "updatedAt": "2026-11-22T12:45:39.000Z"
     },
     {
       "id": "notifier-feishu",
@@ -245,7 +259,9 @@
         "version": "1.0.0",
         "commit": "44f8c4dd20884a5a695809ad380418cee1f6006d",
         "sha256": "d903245f497b6dec5dcdd30071603f4f46bc613da3316dfd7693988a655ac32a"
-      }
+      },
+      "addedAt": "2026-11-22T12:45:39.000Z",
+      "updatedAt": "2026-11-22T12:45:39.000Z"
     },
     {
       "id": "notifier-ntfy",
@@ -275,7 +291,9 @@
         "version": "1.0.0",
         "commit": "44f8c4dd20884a5a695809ad380418cee1f6006d",
         "sha256": "7c58e0cbd52eac5aa78090d12fe339dc9451991c8728003e879dcadd52ba61af"
-      }
+      },
+      "addedAt": "2026-11-22T12:45:39.000Z",
+      "updatedAt": "2026-11-22T12:45:39.000Z"
     },
     {
       "id": "notifier-serverchan",
@@ -304,7 +322,9 @@
         "version": "1.0.0",
         "commit": "44f8c4dd20884a5a695809ad380418cee1f6006d",
         "sha256": "b9ec88a8632cea63938b496c3981f99c022ac365df6d885c48254ec44dd9f2d5"
-      }
+      },
+      "addedAt": "2026-11-22T12:45:39.000Z",
+      "updatedAt": "2026-11-22T12:45:39.000Z"
     },
     {
       "id": "notifier-slack",
@@ -333,7 +353,9 @@
         "version": "1.0.0",
         "commit": "44f8c4dd20884a5a695809ad380418cee1f6006d",
         "sha256": "88327a9440bf22ed7f8a7cc66e40c38b2aee7fd199acef6bdc60990c17589593"
-      }
+      },
+      "addedAt": "2026-11-22T12:45:39.000Z",
+      "updatedAt": "2026-11-22T12:45:39.000Z"
     },
     {
       "id": "notifier-telegram",
@@ -363,7 +385,9 @@
         "version": "1.0.0",
         "commit": "44f8c4dd20884a5a695809ad380418cee1f6006d",
         "sha256": "4b45cf32199dd86d65e452eb4049cdf9e413c14a7539e51cb29cbe5fe05830a1"
-      }
+      },
+      "addedAt": "2026-11-22T12:45:39.000Z",
+      "updatedAt": "2026-11-22T12:45:39.000Z"
     },
     {
       "id": "search-deepseek",
@@ -393,7 +417,9 @@
         "version": "1.0.0",
         "commit": "7e0351f9f84bdecfb47f64c96eaf0ec4612a9186",
         "sha256": "e22e2a3430db60d7b004ea16c0965bd10581330cf385292918b8940277496cf9"
-      }
+      },
+      "addedAt": "2026-11-29T13:49:17.000Z",
+      "updatedAt": "2026-11-29T13:49:17.000Z"
     },
     {
       "id": "search-kimi",
@@ -422,7 +448,9 @@
         "version": "1.0.0",
         "commit": "7e0351f9f84bdecfb47f64c96eaf0ec4612a9186",
         "sha256": "98c3022a8e2dd84107ca8615dc537ee150fb573af634a9937000a1f894abda8b"
-      }
+      },
+      "addedAt": "2026-11-29T13:49:17.000Z",
+      "updatedAt": "2026-11-29T13:49:17.000Z"
     },
     {
       "id": "search-model",
@@ -451,7 +479,9 @@
         "version": "1.0.0",
         "commit": "7e0351f9f84bdecfb47f64c96eaf0ec4612a9186",
         "sha256": "b416f1cf51a8b7e4e1e93de5a8b584413f2936bf772b3efbab77db451ba4a35e"
-      }
+      },
+      "addedAt": "2026-11-29T13:49:17.000Z",
+      "updatedAt": "2026-11-29T13:49:17.000Z"
     }
   ]
 }
