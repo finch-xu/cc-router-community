@@ -13,6 +13,8 @@
 
 ここは [cc-router](https://github.com/finch-xu/cc-router) のプラグインストア用カタログ、**Sparrow Bakery（スズメベーカリー）** です。アプリの「プラグイン」ページは、このリポジトリから生成される `index.json` を読み込みます。
 
+**👉 [公開中のプラグイン一覧を見る](PLUGINS.ja.md)**
+
 現在対応しているプラグインの種類：
 
 | 種類 | ディレクトリ | 内容 |
@@ -37,7 +39,7 @@ media/<プラグイン id>/logo.png        ← 任意、100 KB 以下
 media/<プラグイン id>/shot-1.png      ← 任意、各 500 KB 以下、最大 4 枚
 ```
 
-`index.json` は CI が自動生成するため、手動で編集しないでください。
+`index.json` とプラグイン一覧 `PLUGINS*.md` は CI が自動生成するため、手動で編集しないでください。
 
 ## AI にプラグインを作ってもらう
 

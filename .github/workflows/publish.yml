@@ -17,7 +17,10 @@ jobs:
   index:
     runs-on: ubuntu-latest
     steps:
+      # 完整历史: index.json 里每个插件的 addedAt / updatedAt 取自条目文件的 git log
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/checkout@v4
         with:
           repository: finch-xu/cc-router
@@ -52,11 +55,11 @@ jobs:
           cargo build --release --locked --manifest-path .cc-router-rust/src-tauri/Cargo.toml -p cc-router-plugin-spec --bin ccr-plugin-check
           echo "CCR_PLUGIN_CHECK=$PWD/.cc-router-rust/src-tauri/target/release/ccr-plugin-check" >> "$GITHUB_ENV"
       - run: node scripts/check.mjs --write
-      - name: commit index.json
+      - name: commit index.json and plugin list
         run: |
-          if git diff --quiet -- index.json; then exit 0; fi
+          git add index.json PLUGINS.md PLUGINS.en.md PLUGINS.ja.md
+          if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.json
-          git commit -m "chore: rebuild index.json"
+          git commit -m "chore: rebuild index.json and plugin list"
           git push
