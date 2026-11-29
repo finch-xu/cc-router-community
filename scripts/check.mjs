@@ -8,7 +8,7 @@
 // 与 app 安装时跑的是同一份代码, 两边不会对不上。需要 Node 22.18+ (原生 TS type stripping)。
 // 环境变量 CC_ROUTER_DIR 可指向本地的 cc-router 检出 (默认 ./.cc-router)。
 //
-// 系统插件 (厂商 `provider`、计价 `pricing`、规则 `rules`、通知 `notifier`) 的内容由 cc-router 的 Rust 检查器校验 (app 安装时同一份规则):
+// 系统插件 (厂商 `provider`、计价 `pricing`、规则 `rules`、通知 `notifier`、联网搜索 `search`) 的内容由 cc-router 的 Rust 检查器校验 (app 安装时同一份规则):
 // 环境变量 CCR_PLUGIN_CHECK 指向编好的 `ccr-plugin-check` 二进制 (CI 只在有厂商条目时才编译它)。
 import { registerHooks } from "node:module";
 import { appendFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
@@ -49,7 +49,7 @@ const BIG = 8 * 1024 * 1024;
 const isObj = (v) => typeof v === "object" && v !== null && !Array.isArray(v);
 
 /** 由 Rust 校验内容的类型 (与 cc-router `plugin.rs::SYSTEM_TYPES` 一致)。 */
-const RUST_CHECKED = ["provider", "pricing", "rules", "notifier"];
+const RUST_CHECKED = ["provider", "pricing", "rules", "notifier", "search"];
 
 /**
  * 把下载到的包写进临时目录, 交给 `ccr-plugin-check`。返回 { errors, keyHosts }。
@@ -222,6 +222,10 @@ async function checkEntry(type, file) {
       const hosts = [...(caps.hosts ?? []), ...(caps.base_url_params ?? []).map((p) => `{{params.${p}}}`)].join(", ");
       const fields = caps.fields?.length ? ` · 字段: ${caps.fields.join(", ")}` : "";
       warnings.push(`目标: ${hosts} · 事件: ${(caps.events ?? []).join(", ")}${fields}`);
+    } else if (caps?.kind === "search") {
+      const hosts = caps.hosts?.length ? caps.hosts.join(", ") : "(不直接联网, 交给所选订阅)";
+      const keys = caps.key_providers?.length ? caps.key_providers.join(", ") : "任意透传订阅";
+      warnings.push(`搜索做法: ${(caps.backends ?? []).join(", ")} · 搜索接口: ${hosts} · Key 来源: ${keys}`);
     }
   }
   const size = Object.values(files).reduce((n, b) => n + b.length, 0);

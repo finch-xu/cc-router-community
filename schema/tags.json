@@ -145,6 +145,16 @@
       "id": "pricing:global",
       "zh": "全球厂商",
       "en": "Global providers"
+    },
+    {
+      "id": "search:api",
+      "zh": "搜索 API",
+      "en": "Search API"
+    },
+    {
+      "id": "search:model",
+      "zh": "模型搜索",
+      "en": "Model search"
     }
   ]
 }

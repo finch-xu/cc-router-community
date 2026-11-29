@@ -23,6 +23,7 @@ Plugin types available today:
 | Pricing | `plugins/pricing/` | A price table used to estimate costs, see [docs/pricing-api.md](docs/pricing-api.md) (Chinese); cc-router itself ships no prices |
 | Rules | `plugins/rules/` | Declarative conditions and actions to reroute, adjust parameters, or redact requests in the proxy pipeline, see [docs/rules-api.md](docs/rules-api.md) (Chinese) |
 | Notifier | `plugins/notifier/` | Declarative HTTP push templates for forwarding alerts and daily summaries to phones or chat tools, see [docs/notifier-api.md](docs/notifier-api.md) (Chinese) |
+| Web search | `plugins/search/` | Takes over Claude Code's web search requests and serves them with a vendor search API or a chosen model; the API key only comes from a subscription the user picks, see [docs/search-api.md](docs/search-api.md) (Chinese) |
 
 **Plugins are data, never code.** A theme can only fill in a published token table ([docs/theme-api.md](docs/theme-api.md)) — no CSS selectors, no network access, no scripts. That's why redesigns of cc-router won't leave your theme half-applied. Receipts are restricted HTML templates + CSS that can only read a published table of data fields ([docs/receipt-api.md](docs/receipt-api.md)). A provider plugin is a provider description checked by cc-router's Rust checker; before installing, users see which domains will receive the API key they enter.
 
@@ -110,7 +111,7 @@ For provider plugins, set `"type": "provider"` and `"entry": "provider.yaml"`, a
 ## Submitting
 
 1. Fork this repo.
-2. Add `plugins/theme/<id>.json` (receipts in `plugins/receipt/<id>.json`, providers in `plugins/provider/<id>.json`, pricing in `plugins/pricing/<id>.json`, rules in `plugins/rules/<id>.json`, notifiers in `plugins/notifier/<id>.json`):
+2. Add `plugins/theme/<id>.json` (receipts in `plugins/receipt/<id>.json`, providers in `plugins/provider/<id>.json`, pricing in `plugins/pricing/<id>.json`, rules in `plugins/rules/<id>.json`, notifiers in `plugins/notifier/<id>.json`, web search in `plugins/search/<id>.json`):
 
    ```json
    {
