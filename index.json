@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generatedAt": "2026-12-19T03:48:19.145Z",
+  "generatedAt": "2026-12-25T02:43:02.614Z",
   "plugins": [
     {
       "id": "sparrow-sun",
@@ -71,6 +71,62 @@
       },
       "addedAt": "2026-11-22T05:19:13.000Z",
       "updatedAt": "2026-11-22T05:44:23.000Z"
+    },
+    {
+      "id": "pickleport-claude",
+      "type": "provider",
+      "name": {
+        "zh": "川行（Claude）",
+        "en": "PicklePort (Claude)"
+      },
+      "description": {
+        "zh": "用川行 Claude 分组密钥接入 Anthropic Messages。仅供成年人学习和工作使用。需充值，按量计费。",
+        "en": "Use a PicklePort Claude group key for Anthropic Messages. For adults using the service for study or work. Prepaid, usage-based billing."
+      },
+      "author": "川行 PicklePort",
+      "homepage": "https://pickleportapi.com",
+      "repo": "Bitcoinnewbee/pickleport-cc-router",
+      "path": "pickleport-claude",
+      "tags": [
+        "provider:relay",
+        "provider:aggregator"
+      ],
+      "screenshots": [],
+      "latest": {
+        "version": "0.1.0",
+        "commit": "f8dd207e19ce129fa8672fd4fb8a535e2ad952eb",
+        "sha256": "3d01f4a7b6c022ce85f7d8e569bc7bc09cc170a4020416f018b143bc9ee5c194"
+      },
+      "addedAt": "2026-12-25T02:41:50.000Z",
+      "updatedAt": "2026-12-25T02:41:50.000Z"
+    },
+    {
+      "id": "pickleport-openai",
+      "type": "provider",
+      "name": {
+        "zh": "川行（GPT）",
+        "en": "PicklePort (GPT)"
+      },
+      "description": {
+        "zh": "用川行 GPT 分组密钥接入 OpenAI Responses。仅供成年人学习和工作使用。需充值，按量计费。",
+        "en": "Use a PicklePort GPT group key for OpenAI Responses. For adults using the service for study or work. Prepaid, usage-based billing."
+      },
+      "author": "川行 PicklePort",
+      "homepage": "https://pickleportapi.com",
+      "repo": "Bitcoinnewbee/pickleport-cc-router",
+      "path": "pickleport-openai",
+      "tags": [
+        "provider:relay",
+        "provider:aggregator"
+      ],
+      "screenshots": [],
+      "latest": {
+        "version": "0.1.0",
+        "commit": "f8dd207e19ce129fa8672fd4fb8a535e2ad952eb",
+        "sha256": "f6ef56fb63b795826273ab1c3b9d31fecdefe16c162f34bd953967644d90a96a"
+      },
+      "addedAt": "2026-12-25T02:41:50.000Z",
+      "updatedAt": "2026-12-25T02:41:50.000Z"
     },
     {
       "id": "undersky",

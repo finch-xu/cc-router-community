@@ -3,7 +3,7 @@
 
 [中文](PLUGINS.md) · [English](PLUGINS.en.md) · [日本語](PLUGINS.ja.md)
 
-目前共 16 个插件，都可以在 cc-router 的「插件」页面里直接安装。想做自己的插件，请看 [README](README.md)。
+目前共 18 个插件，都可以在 cc-router 的「插件」页面里直接安装。想做自己的插件，请看 [README](README.md)。
 
 ## 界面主题 (1)
 
@@ -17,10 +17,12 @@
 |---|---|---|---|---|
 | [**麻雀面包房**](https://github.com/finch-xu/cc-router/tree/45fae26d8c95ffb1267b4a6703fea71312e78179/examples/plugins/receipt-sparrow-bakery)<br>`receipt-sparrow-bakery` · [截图](media/receipt-sparrow-bakery/shot-1.png) | 每天新鲜出炉的 token。小票插件的写法示范：循环、条件、二维码、logo 与内置字体。 | cc-router | 1.0.2 | 2026-11-22 |
 
-## 厂商 (1)
+## 厂商 (3)
 
 | 插件 | 简介 | 作者 | 版本 | 更新于 |
 |---|---|---|---|---|
+| [**川行（Claude）**](https://github.com/Bitcoinnewbee/pickleport-cc-router/tree/f8dd207e19ce129fa8672fd4fb8a535e2ad952eb/pickleport-claude)<br>`pickleport-claude` | 用川行 Claude 分组密钥接入 Anthropic Messages。仅供成年人学习和工作使用。需充值，按量计费。 | 川行 PicklePort | 0.1.0 | 2026-12-25 |
+| [**川行（GPT）**](https://github.com/Bitcoinnewbee/pickleport-cc-router/tree/f8dd207e19ce129fa8672fd4fb8a535e2ad952eb/pickleport-openai)<br>`pickleport-openai` | 用川行 GPT 分组密钥接入 OpenAI Responses。仅供成年人学习和工作使用。需充值，按量计费。 | 川行 PicklePort | 0.1.0 | 2026-12-25 |
 | [**UnderSky**](https://github.com/underskyapp/ccr-provider-undersky/tree/a0f30cb210678bce5ce13632155aed1d8fb5da34)<br>`undersky` | UnderSky API 中转：一把 Key 调用 Gemini 4、DeepSeek V4.1 / Pro、Claude、GPT-6.2 等模型，Anthropic Messages 兼容，按量计费 | underskyapp | 1.0.0 | 2026-12-19 |
 
 ## 计价 (1)

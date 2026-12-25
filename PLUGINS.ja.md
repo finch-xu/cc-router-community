@@ -3,7 +3,7 @@
 
 [中文](PLUGINS.md) · [English](PLUGINS.en.md) · [日本語](PLUGINS.ja.md)
 
-現在 16 個のプラグインがあり、どれも cc-router の「プラグイン」ページから直接インストールできます。自分で作る方法は [README](README.ja.md) をご覧ください。
+現在 18 個のプラグインがあり、どれも cc-router の「プラグイン」ページから直接インストールできます。自分で作る方法は [README](README.ja.md) をご覧ください。
 
 ## UI テーマ (1)
 
@@ -17,10 +17,12 @@
 |---|---|---|---|---|
 | [**スズメベーカリー**](https://github.com/finch-xu/cc-router/tree/45fae26d8c95ffb1267b4a6703fea71312e78179/examples/plugins/receipt-sparrow-bakery)<br>`receipt-sparrow-bakery` · [スクリーンショット](media/receipt-sparrow-bakery/shot-1.png) | 毎日焼きたてのトークン。レシートプラグインの書き方の見本：ループ・条件・QR コード・ロゴ・内蔵フォント。 | cc-router | 1.0.2 | 2026-11-22 |
 
-## プロバイダー (1)
+## プロバイダー (3)
 
 | プラグイン | 説明 | 作者 | バージョン | 更新日 |
 |---|---|---|---|---|
+| [**PicklePort (Claude)**](https://github.com/Bitcoinnewbee/pickleport-cc-router/tree/f8dd207e19ce129fa8672fd4fb8a535e2ad952eb/pickleport-claude)<br>`pickleport-claude` | Use a PicklePort Claude group key for Anthropic Messages. For adults using the service for study or work. Prepaid, usage-based billing. | 川行 PicklePort | 0.1.0 | 2026-12-25 |
+| [**PicklePort (GPT)**](https://github.com/Bitcoinnewbee/pickleport-cc-router/tree/f8dd207e19ce129fa8672fd4fb8a535e2ad952eb/pickleport-openai)<br>`pickleport-openai` | Use a PicklePort GPT group key for OpenAI Responses. For adults using the service for study or work. Prepaid, usage-based billing. | 川行 PicklePort | 0.1.0 | 2026-12-25 |
 | [**UnderSky**](https://github.com/underskyapp/ccr-provider-undersky/tree/a0f30cb210678bce5ce13632155aed1d8fb5da34)<br>`undersky` | UnderSky API relay: one key for Gemini 4, DeepSeek V4.1 / Pro, Claude, GPT-6.2 and more over the Anthropic Messages API, pay as you go | underskyapp | 1.0.0 | 2026-12-19 |
 
 ## 料金表 (1)
