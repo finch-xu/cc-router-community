@@ -1,0 +1,13 @@
+{
+  "repo": "Bitcoinnewbee/pickleport-cc-router",
+  "path": "pickleport-claude",
+  "tags": [
+    "provider:relay",
+    "provider:aggregator"
+  ],
+  "versions": [
+    {
+      "commit": "f8dd207e19ce129fa8672fd4fb8a535e2ad952eb"
+    }
+  ]
+}
