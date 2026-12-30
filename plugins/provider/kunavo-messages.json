@@ -1,0 +1,13 @@
+{
+  "repo": "cooldk/kunavo-examples",
+  "path": "cc-router-kunavo",
+  "tags": [
+    "provider:relay",
+    "provider:aggregator"
+  ],
+  "versions": [
+    {
+      "commit": "c4b11149435cb2a26f7d00b9379c2a2929ff18d3"
+    }
+  ]
+}
