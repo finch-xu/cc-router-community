@@ -1,0 +1,12 @@
+{
+  "repo": "feng2026-3/cc-router-provider-vooqi",
+  "tags": [
+    "provider:relay",
+    "provider:aggregator"
+  ],
+  "versions": [
+    {
+      "commit": "64b7299485ebbf018c2c8835d529ae6306560438"
+    }
+  ]
+}
