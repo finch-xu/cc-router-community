@@ -3,7 +3,7 @@
 
 [中文](PLUGINS.md) · [English](PLUGINS.en.md) · [日本語](PLUGINS.ja.md)
 
-19 plugins so far, all installable from the **Plugins** page in cc-router. To make your own, see the [README](README.en.md).
+20 plugins so far, all installable from the **Plugins** page in cc-router. To make your own, see the [README](README.en.md).
 
 ## UI themes (1)
 
@@ -17,10 +17,11 @@
 |---|---|---|---|---|
 | [**Sparrow Bakery**](https://github.com/finch-xu/cc-router/tree/45fae26d8c95ffb1267b4a6703fea71312e78179/examples/plugins/receipt-sparrow-bakery)<br>`receipt-sparrow-bakery` · [screenshots](media/receipt-sparrow-bakery/shot-1.png) | Fresh tokens, baked daily. Shows how to write a receipt plugin: loops, conditions, QR code, logo and built-in fonts. | cc-router | 1.0.2 | 2026-11-22 |
 
-## Providers (4)
+## Providers (5)
 
 | Plugin | Description | Author | Version | Updated |
 |---|---|---|---|---|
+| [**Vooqi API**](https://github.com/feng2026-3/cc-router-provider-vooqi/tree/64b7299485ebbf018c2c8835d529ae6306560438)<br>`vooqi` | Connects to the Claude group through Vooqi API's native Anthropic Messages endpoint. | feng2026-3 | 1.0.0 | 2027-01-01 |
 | [**Kunavo Messages**](https://github.com/cooldk/kunavo-examples/tree/c4b11149435cb2a26f7d00b9379c2a2929ff18d3/cc-router-kunavo)<br>`kunavo-messages` | Use Claude models through the native Messages endpoint and read available USD after holds. Generation is metered. | cooldk | 1.0.0 | 2026-12-30 |
 | [**PicklePort (Claude)**](https://github.com/Bitcoinnewbee/pickleport-cc-router/tree/f8dd207e19ce129fa8672fd4fb8a535e2ad952eb/pickleport-claude)<br>`pickleport-claude` | Use a PicklePort Claude group key for Anthropic Messages. For adults using the service for study or work. Prepaid, usage-based billing. | 川行 PicklePort | 0.1.0 | 2026-12-25 |
 | [**PicklePort (GPT)**](https://github.com/Bitcoinnewbee/pickleport-cc-router/tree/f8dd207e19ce129fa8672fd4fb8a535e2ad952eb/pickleport-openai)<br>`pickleport-openai` | Use a PicklePort GPT group key for OpenAI Responses. For adults using the service for study or work. Prepaid, usage-based billing. | 川行 PicklePort | 0.1.0 | 2026-12-25 |

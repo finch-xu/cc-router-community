@@ -1,6 +1,6 @@
 {
   "index": 1,
-  "generatedAt": "2026-12-30T15:54:00.781Z",
+  "generatedAt": "2027-01-01T12:26:03.963Z",
   "plugins": [
     {
       "id": "sparrow-sun",
@@ -188,6 +188,38 @@
       },
       "addedAt": "2026-12-19T03:47:04.000Z",
       "updatedAt": "2026-12-19T03:47:04.000Z"
+    },
+    {
+      "id": "vooqi",
+      "type": "provider",
+      "name": {
+        "zh": "伍六七API",
+        "zh-Hant": "伍六七API",
+        "en": "Vooqi API",
+        "ja": "Vooqi API"
+      },
+      "description": {
+        "zh": "通过伍六七API的原生 Anthropic Messages 接口连接 Claude 分组。",
+        "zh-Hant": "透過伍六七API的原生 Anthropic Messages 介面連接 Claude 分組。",
+        "en": "Connects to the Claude group through Vooqi API's native Anthropic Messages endpoint.",
+        "ja": "Vooqi API のネイティブ Anthropic Messages エンドポイントで Claude グループに接続します。"
+      },
+      "author": "feng2026-3",
+      "license": "MIT",
+      "homepage": "https://vooqi.xyz/",
+      "repo": "feng2026-3/cc-router-provider-vooqi",
+      "tags": [
+        "provider:relay",
+        "provider:aggregator"
+      ],
+      "screenshots": [],
+      "latest": {
+        "version": "1.0.0",
+        "commit": "64b7299485ebbf018c2c8835d529ae6306560438",
+        "sha256": "1928993a7ac35bdfac6d89ac215cb1881a3b59d83d95bc17c35050a328808132"
+      },
+      "addedAt": "2027-01-01T12:25:23.000Z",
+      "updatedAt": "2027-01-01T12:25:23.000Z"
     },
     {
       "id": "model-pricing",
