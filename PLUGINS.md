@@ -3,7 +3,7 @@
 
 [中文](PLUGINS.md) · [English](PLUGINS.en.md) · [日本語](PLUGINS.ja.md)
 
-目前共 20 个插件，都可以在 cc-router 的「插件」页面里直接安装。想做自己的插件，请看 [README](README.md)。
+目前共 21 个插件，都可以在 cc-router 的「插件」页面里直接安装。想做自己的插件，请看 [README](README.md)。
 
 ## 界面主题 (1)
 
@@ -27,10 +27,11 @@
 | [**川行（GPT）**](https://github.com/Bitcoinnewbee/pickleport-cc-router/tree/f8dd207e19ce129fa8672fd4fb8a535e2ad952eb/pickleport-openai)<br>`pickleport-openai` | 用川行 GPT 分组密钥接入 OpenAI Responses。仅供成年人学习和工作使用。需充值，按量计费。 | 川行 PicklePort | 0.1.0 | 2026-12-25 |
 | [**UnderSky**](https://github.com/underskyapp/ccr-provider-undersky/tree/a0f30cb210678bce5ce13632155aed1d8fb5da34)<br>`undersky` | UnderSky API 中转：一把 Key 调用 Gemini 4、DeepSeek V4.1 / Pro、Claude、GPT-6.2 等模型，Anthropic Messages 兼容，按量计费 | underskyapp | 1.0.0 | 2026-12-19 |
 
-## 计价 (1)
+## 计价 (2)
 
 | 插件 | 简介 | 作者 | 版本 | 更新于 |
 |---|---|---|---|---|
+| [**Kunavo 消息接口计价**](https://github.com/cooldk/kunavo-examples/tree/77fe57e376d8cd7161da40d8341d54c6325249f8/cc-router-rates)<br>`kunavo-message-rates` | 仅供 Kunavo 消息接口插件估算 14 个 Claude 型号的美元费用。2027-01-01 公开价格。未含分档计费的 Haiku 5.5。 | cooldk | 1.0.0 | 2027-01-02 |
 | [**全球模型价格表（USD）**](https://github.com/finch-xu/cc-router-model-pricing/tree/ba74a47c980d374ac0be32a217382b0772eb88c6)<br>`model-pricing` | 基于 models.dev（辅以 OpenRouter 与 LiteLLM 补齐）生成的全量 USD 计价表，覆盖主流海内外厂商与常见中转模型，含缓存读写价格。最近同步：2026-11-22。 | finch-xu | 1.0.0 | 2026-11-22 |
 
 ## 规则 (2)

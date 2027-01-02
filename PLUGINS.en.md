@@ -3,7 +3,7 @@
 
 [中文](PLUGINS.md) · [English](PLUGINS.en.md) · [日本語](PLUGINS.ja.md)
 
-20 plugins so far, all installable from the **Plugins** page in cc-router. To make your own, see the [README](README.en.md).
+21 plugins so far, all installable from the **Plugins** page in cc-router. To make your own, see the [README](README.en.md).
 
 ## UI themes (1)
 
@@ -27,10 +27,11 @@
 | [**PicklePort (GPT)**](https://github.com/Bitcoinnewbee/pickleport-cc-router/tree/f8dd207e19ce129fa8672fd4fb8a535e2ad952eb/pickleport-openai)<br>`pickleport-openai` | Use a PicklePort GPT group key for OpenAI Responses. For adults using the service for study or work. Prepaid, usage-based billing. | 川行 PicklePort | 0.1.0 | 2026-12-25 |
 | [**UnderSky**](https://github.com/underskyapp/ccr-provider-undersky/tree/a0f30cb210678bce5ce13632155aed1d8fb5da34)<br>`undersky` | UnderSky API relay: one key for Gemini 4, DeepSeek V4.1 / Pro, Claude, GPT-6.2 and more over the Anthropic Messages API, pay as you go | underskyapp | 1.0.0 | 2026-12-19 |
 
-## Pricing (1)
+## Pricing (2)
 
 | Plugin | Description | Author | Version | Updated |
 |---|---|---|---|---|
+| [**Kunavo Messages rates**](https://github.com/cooldk/kunavo-examples/tree/77fe57e376d8cd7161da40d8341d54c6325249f8/cc-router-rates)<br>`kunavo-message-rates` | USD estimates for 14 Claude IDs on Kunavo Messages only. Public rates on 2027-01-01. Excludes tiered Haiku 5.5. | cooldk | 1.0.0 | 2027-01-02 |
 | [**Global Model Pricing (USD)**](https://github.com/finch-xu/cc-router-model-pricing/tree/ba74a47c980d374ac0be32a217382b0772eb88c6)<br>`model-pricing` | Comprehensive USD pricing table generated from models.dev (supplemented by OpenRouter and LiteLLM), covering major global & China providers plus wildcard fallbacks with cache read/write rates. Last synced: 2026-11-22. | finch-xu | 1.0.0 | 2026-11-22 |
 
 ## Rules (2)
