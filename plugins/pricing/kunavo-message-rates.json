@@ -1,0 +1,12 @@
+{
+  "repo": "cooldk/kunavo-examples",
+  "path": "cc-router-rates",
+  "tags": [
+    "pricing:usd"
+  ],
+  "versions": [
+    {
+      "commit": "77fe57e376d8cd7161da40d8341d54c6325249f8"
+    }
+  ]
+}
